@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cantinho do Sabor - Lanches, Pastéis & Muito Mais</title>
+    <meta
+      name="description"
+      content="Cantinho do Sabor: lanches, pastéis, salgados, caldos, bolos e doces. Tudo feito com muito carinho. Peça pelo WhatsApp!"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Baloo+2:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Botão WhatsApp Flutuante -->
+    <a
+      class="wpp-float"
+      href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20no%20Cantinho%20do%20Sabor!"
+      target="_blank"
+      rel="noopener"
+      aria-label="WhatsApp"
+    >
+      <div class="wpp-float-pulse"></div>
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="26"
+        height="26"
+        viewBox="0 0 24 24"
+        fill="white"
+      >
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"
+        />
+        <path
+          d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.118 1.532 5.845L.057 23.487a.5.5 0 00.611.611l5.576-1.461A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.6a9.577 9.577 0 01-4.861-1.32l-.349-.208-3.609.945.965-3.523-.229-.363A9.567 9.567 0 012.4 12C2.4 6.697 6.697 2.4 12 2.4S21.6 6.697 21.6 12 17.303 21.6 12 21.6z"
+        />
+      </svg>
+      <span class="wpp-tooltip">Pedir agora!</span>
+    </a>
+
+    <!-- TOPBAR -->
+    <div class="topbar">
+      <i data-lucide="bike" style="width: 15px; height: 15px"></i>
+      Delivery pelo WhatsApp &nbsp;|&nbsp;
+      <span>Peça agora e receba em casa!</span>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="navbar-inner">
+        <div class="nav-logo">Cantinho <em>do Sabor</em></div>
+        <ul class="nav-links">
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#combos">Combos</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a
+            class="btn btn-primary"
+            href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido!"
+            target="_blank"
+            rel="noopener"
+          >
+            <i
+              data-lucide="shopping-cart"
+              style="width: 17px; height: 17px"
+            ></i>
+            Fazer Pedido
+          </a>
+        </div>
+        <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#cardapio" onclick="toggleMenu()">Cardápio</a>
+        <a href="#combos" onclick="toggleMenu()">Combos</a>
+        <a href="#diferenciais" onclick="toggleMenu()">Diferenciais</a>
+        <a href="#depoimentos" onclick="toggleMenu()">Depoimentos</a>
+        <a href="#faq" onclick="toggleMenu()">FAQ</a>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-shape" aria-hidden="true"></div>
+      <div class="hero-img-bg" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=900&q=80&auto=format&fit=crop"
+          alt=""
+          loading="eager"
+        />
+      </div>
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <div class="hero-badge-dot"></div>
+            Aberto agora — Peça pelo WhatsApp
+          </div>
+          <h1 class="hero-title">
+            Sabor<br /><span class="gold">de verdade</span><br />perto de você
+          </h1>
+          <p class="hero-subtitle">
+            Lanches artesanais, pastéis fresquinhos, salgados crocantes e muito
+            mais. Tudo feito com muito carinho e ingredientes de qualidade.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#cardapio">
+              <i data-lucide="utensils" style="width: 17px; height: 17px"></i>
+              Ver Cardápio
+            </a>
+            <a
+              class="btn btn-outline"
+              href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido!"
+              target="_blank"
+              rel="noopener"
+            >
+              <i data-lucide="bike" style="width: 17px; height: 17px"></i> Pedir
+              Agora
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="hero-stat-num">500+</div>
+              <div class="hero-stat-label">Clientes felizes</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">6</div>
+              <div class="hero-stat-label">Categorias no menu</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">4.9</div>
+              <div class="hero-stat-label">Avaliação média</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card-main">
+            <img
+              class="hero-card-img"
+              src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&q=80&auto=format&fit=crop"
+              alt="Destaque do dia"
+              loading="eager"
+            />
+            <div class="hero-card-body">
+              <div class="hero-card-title">
+                <i
+                  data-lucide="flame"
+                  style="width: 18px; height: 18px; color: var(--orange)"
+                ></i>
+                Destaques do Dia
+              </div>
+              <ul class="hero-card-items">
+                <li class="hero-card-item">
+                  <div class="hero-card-icon">
+                    <i
+                      data-lucide="sandwich"
+                      style="width: 18px; height: 18px"
+                    ></i>
+                  </div>
+                  X-Tudo Especial <span class="hero-card-price">R$ 18</span>
+                </li>
+                <li class="hero-card-item">
+                  <div class="hero-card-icon">
+                    <i
+                      data-lucide="package"
+                      style="width: 18px; height: 18px"
+                    ></i>
+                  </div>
+                  Pastel Misto <span class="hero-card-price">R$ 8</span>
+                </li>
+                <li class="hero-card-item">
+                  <div class="hero-card-icon">
+                    <i data-lucide="soup" style="width: 18px; height: 18px"></i>
+                  </div>
+                  Caldo de Feijão <span class="hero-card-price">R$ 10</span>
+                </li>
+                <li class="hero-card-item">
+                  <div class="hero-card-icon">
+                    <i data-lucide="cake" style="width: 18px; height: 18px"></i>
+                  </div>
+                  Pudim Caseiro <span class="hero-card-price">R$ 7</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="hero-card-delivery">
+            <div class="hcd-icon">
+              <i data-lucide="bike" style="width: 24px; height: 24px"></i>
+            </div>
+            <div>
+              <div class="hcd-text">Delivery Disponível!</div>
+              <div class="hcd-sub">Peça pelo WhatsApp com facilidade</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIAS -->
+    <div class="cats-strip" id="cardapio">
+      <div class="cats-list">
+        <button class="cat-pill active" onclick="selectCat(this, 'lanches')">
+          <i data-lucide="sandwich"></i> Lanches
+        </button>
+        <button class="cat-pill" onclick="selectCat(this, 'pasteis')">
+          <i data-lucide="package"></i> Pastéis
+        </button>
+        <button class="cat-pill" onclick="selectCat(this, 'salgados')">
+          <i data-lucide="cookie"></i> Salgados
+        </button>
+        <button class="cat-pill" onclick="selectCat(this, 'caldos')">
+          <i data-lucide="soup"></i> Caldos
+        </button>
+        <button class="cat-pill" onclick="selectCat(this, 'bolos')">
+          <i data-lucide="cake"></i> Bolos
+        </button>
+        <button class="cat-pill" onclick="selectCat(this, 'doces')">
+          <i data-lucide="candy"></i> Doces
+        </button>
+      </div>
+    </div>
+
+    <!-- CARDÁPIO -->
+    <section class="menu-section">
+      <div class="container">
+        <div class="menu-header">
+          <div>
+            <div class="section-label">Cardápio</div>
+            <h2 class="section-title" id="menu-heading">Lanches</h2>
+            <p class="section-sub" id="menu-desc">
+              Hambúrgueres artesanais preparados na hora, com pão macio e
+              ingredientes frescos.
+            </p>
+          </div>
+          <a
+            class="btn btn-primary"
+            href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido!"
+            target="_blank"
+            rel="noopener"
+          >
+            <i data-lucide="shopping-bag" style="width: 17px; height: 17px"></i>
+            Pedir pelo WhatsApp
+          </a>
+        </div>
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section class="why-section" id="diferenciais">
+      <div class="container">
+        <div class="why-header reveal">
+          <div class="section-label">Por que nos escolher?</div>
+          <h2 class="section-title">
+            Feito com <span style="color: var(--gold)">muito carinho</span>
+          </h2>
+          <p class="section-sub">
+            Cada detalhe importa. Da escolha dos ingredientes até a entrega na
+            sua porta.
+          </p>
+        </div>
+        <div class="why-grid">
+          <div class="why-card reveal" style="transition-delay: 0s">
+            <div class="why-icon">
+              <i data-lucide="chef-hat" style="width: 24px; height: 24px"></i>
+            </div>
+            <div class="why-title">Feito na hora</div>
+            <p class="why-desc">
+              Nada de comida parada. Tudo preparado fresquinho no momento do
+              pedido.
+            </p>
+          </div>
+          <div class="why-card reveal" style="transition-delay: 0.08s">
+            <div class="why-icon">
+              <i data-lucide="leaf" style="width: 24px; height: 24px"></i>
+            </div>
+            <div class="why-title">Ingredientes frescos</div>
+            <p class="why-desc">
+              Selecionamos os melhores ingredientes para garantir sabor e
+              qualidade em cada prato.
+            </p>
+          </div>
+          <div class="why-card reveal" style="transition-delay: 0.16s">
+            <div class="why-icon">
+              <i data-lucide="bike" style="width: 24px; height: 24px"></i>
+            </div>
+            <div class="why-title">Delivery rápido</div>
+            <p class="why-desc">
+              Pediu, chegou. Entregamos com agilidade para você não esperar com
+              fome.
+            </p>
+          </div>
+          <div class="why-card reveal" style="transition-delay: 0.24s">
+            <div class="why-icon">
+              <i
+                data-lucide="circle-dollar-sign"
+                style="width: 24px; height: 24px"
+              ></i>
+            </div>
+            <div class="why-title">Preço justo</div>
+            <p class="why-desc">
+              Comida boa não precisa custar caro. Aqui o seu dinheiro vale muito
+              mais.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMBOS -->
+    <section class="combo-section" id="combos">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-label">Promoções</div>
+          <h2 class="section-title">
+            Combos <span style="color: var(--red)">imperdíveis</span>
+          </h2>
+          <p class="section-sub">
+            Mais sabor por menos. Combinações pensadas para te deixar ainda mais
+            satisfeito.
+          </p>
+        </div>
+        <div class="combo-grid">
+          <div class="combo-card destaque reveal">
+            <div class="combo-badge">Mais vendido</div>
+            <img
+              class="combo-card-img"
+              src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=700&q=80&auto=format&fit=crop"
+              alt="Combo Duplo"
+              loading="lazy"
+            />
+            <div class="combo-body">
+              <div class="combo-name">Combo Duplo</div>
+              <p class="combo-desc">
+                O clássico favorito do Cantinho: hambúrguer + pastel fresquinho
+                saindo do óleo.
+              </p>
+              <div class="combo-itens">
+                <div class="combo-item-line">
+                  <i data-lucide="check-circle"></i> 1 X-Salada artesanal
+                </div>
+                <div class="combo-item-line">
+                  <i data-lucide="check-circle"></i> 2 Pastéis de carne ou
+                  queijo
+                </div>
+                <div class="combo-item-line">
+                  <i data-lucide="check-circle"></i> 1 Refresco gelado
+                </div>
+              </div>
+              <div class="combo-price-row">
+                <div class="combo-price">R$ 28</div>
+                <div class="combo-price-de">R$ 35</div>
+                <div class="combo-economia">Economize R$ 7</div>
+              </div>
+              <a
+                class="btn btn-primary"
+                style="width: 100%; justify-content: center"
+                href="https://wa.me/5500000000000?text=Quero%20o%20Combo%20Duplo!"
+                target="_blank"
+                rel="noopener"
+              >
+                <i
+                  data-lucide="shopping-cart"
+                  style="width: 16px; height: 16px"
+                ></i>
+                Pedir este combo
+              </a>
+            </div>
+          </div>
+          <div class="combo-card reveal" style="transition-delay: 0.1s">
+            <img
+              class="combo-card-img"
+              src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=700&q=80&auto=format&fit=crop"
+              alt="Combo Família"
+              loading="lazy"
+            />
+            <div class="combo-body">
+              <div class="combo-name">Combo Família</div>
+              <p class="combo-desc">
+                Para reunir todo mundo em volta da mesa com muito sabor e
+                variedade.
+              </p>
+              <div class="combo-itens">
+                <div class="combo-item-line">
+                  <i data-lucide="check-circle"></i> 1 Porção de salgados (6
+                  un.)
+                </div>
+                <div class="combo-item-line">
+                  <i data-lucide="check-circle"></i> 1 Caldo grande
+                </div>
+                <div class="combo-item-line">
+                  <i data-lucide="check-circle"></i> 1 Bolo no pote
+                </div>
+                <div class="combo-item-line">
+                  <i data-lucide="check-circle"></i> 4 Brigadeiros
+                </div>
+              </div>
+              <div class="combo-price-row">
+                <div class="combo-price">R$ 52</div>
+                <div class="combo-price-de">R$ 64</div>
+                <div class="combo-economia">Economize R$ 12</div>
+              </div>
+              <a
+                class="btn btn-gold"
+                style="width: 100%; justify-content: center"
+                href="https://wa.me/5500000000000?text=Quero%20o%20Combo%20Fam%C3%ADlia!"
+                target="_blank"
+                rel="noopener"
+              >
+                <i
+                  data-lucide="shopping-cart"
+                  style="width: 16px; height: 16px"
+                ></i>
+                Pedir este combo
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="gallery-section">
+      <div class="container">
+        <div class="gallery-header reveal">
+          <div class="section-label">Nossa comida</div>
+          <h2 class="section-title">
+            Feito com <span style="color: var(--gold)">amor e capricho</span>
+          </h2>
+          <p class="section-sub">
+            Cada prato é preparado fresquinho. Veja o que sai da nossa cozinha
+            todo dia.
+          </p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900&q=80&auto=format&fit=crop"
+              alt="Lanches artesanais"
+              loading="lazy"
+            />
+            <div class="gallery-overlay">
+              <div class="gallery-overlay-label">Lanches artesanais</div>
+              <div class="gallery-overlay-sub">
+                <i data-lucide="arrow-right"></i> Ver cardápio
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item reveal" style="transition-delay: 0.07s">
+            <img
+              src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600&q=80&auto=format&fit=crop"
+              alt="Pastéis crocantes"
+              loading="lazy"
+            />
+            <div class="gallery-overlay">
+              <div class="gallery-overlay-label">Pastéis crocantes</div>
+              <div class="gallery-overlay-sub">
+                <i data-lucide="arrow-right"></i> Ver cardápio
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item reveal" style="transition-delay: 0.14s">
+            <img
+              src="https://images.unsplash.com/photo-1575426132736-1de8bf792183?w=600&q=80&auto=format&fit=crop"
+              alt="Salgados frescos"
+              loading="lazy"
+            />
+            <div class="gallery-overlay">
+              <div class="gallery-overlay-label">Salgados frescos</div>
+              <div class="gallery-overlay-sub">
+                <i data-lucide="arrow-right"></i> Ver cardápio
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item reveal" style="transition-delay: 0.21s">
+            <img
+              src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600&q=80&auto=format&fit=crop"
+              alt="Caldos quentinhos"
+              loading="lazy"
+            />
+            <div class="gallery-overlay">
+              <div class="gallery-overlay-label">Caldos quentinhos</div>
+              <div class="gallery-overlay-sub">
+                <i data-lucide="arrow-right"></i> Ver cardápio
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item reveal" style="transition-delay: 0.28s">
+            <img
+              src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80&auto=format&fit=crop"
+              alt="Bolos caseiros"
+              loading="lazy"
+            />
+            <div class="gallery-overlay">
+              <div class="gallery-overlay-label">Bolos caseiros</div>
+              <div class="gallery-overlay-sub">
+                <i data-lucide="arrow-right"></i> Ver cardápio
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item reveal" style="transition-delay: 0.35s">
+            <img
+              src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600&q=80&auto=format&fit=crop"
+              alt="Doces artesanais"
+              loading="lazy"
+            />
+            <div class="gallery-overlay">
+              <div class="gallery-overlay-label">Doces artesanais</div>
+              <div class="gallery-overlay-sub">
+                <i data-lucide="arrow-right"></i> Ver cardápio
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="reviews-section" id="depoimentos">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-label">Depoimentos</div>
+          <h2 class="section-title">O que nossos clientes dizem</h2>
+        </div>
+        <div class="reviews-grid">
+          <div class="review-card reveal">
+            <img
+              class="review-card-img"
+              src="https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?w=600&q=80&auto=format&fit=crop"
+              alt="Pastel"
+              loading="lazy"
+            />
+            <div class="review-card-body">
+              <div class="review-stars">
+                <i data-lucide="star"></i><i data-lucide="star"></i
+                ><i data-lucide="star"></i><i data-lucide="star"></i
+                ><i data-lucide="star"></i>
+              </div>
+              <p class="review-text">
+                "O pastel de carne é simplesmente incrível! Crocante por fora,
+                recheio generoso. Peço toda semana pelo WhatsApp e chega
+                rapidinho."
+              </p>
+              <div class="review-author">
+                <div class="review-avatar">AM</div>
+                <div>
+                  <div class="review-name">Ana Maria</div>
+                  <div class="review-role">Cliente fiel há 2 anos</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card reveal" style="transition-delay: 0.1s">
+            <img
+              class="review-card-img"
+              src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600&q=80&auto=format&fit=crop"
+              alt="Caldo"
+              loading="lazy"
+            />
+            <div class="review-card-body">
+              <div class="review-stars">
+                <i data-lucide="star"></i><i data-lucide="star"></i
+                ><i data-lucide="star"></i><i data-lucide="star"></i
+                ><i data-lucide="star"></i>
+              </div>
+              <p class="review-text">
+                "Melhor caldo de feijão da região! Sempre que chega aquele tempo
+                frio, é no Cantinho do Sabor que eu confio. Atendimento nota
+                10."
+              </p>
+              <div class="review-author">
+                <div class="review-avatar">JS</div>
+                <div>
+                  <div class="review-name">João Silva</div>
+                  <div class="review-role">Cliente frequente</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card reveal" style="transition-delay: 0.2s">
+            <img
+              class="review-card-img"
+              src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=600&q=80&auto=format&fit=crop"
+              alt="Hambúrguer"
+              loading="lazy"
+            />
+            <div class="review-card-body">
+              <div class="review-stars">
+                <i data-lucide="star"></i><i data-lucide="star"></i
+                ><i data-lucide="star"></i><i data-lucide="star"></i
+                ><i data-lucide="star"></i>
+              </div>
+              <p class="review-text">
+                "O X-Tudo deixa qualquer hambúrguer famoso no chinelo.
+                Ingredientes frescos, pão macio, muito recheio. Recomendo
+                demais!"
+              </p>
+              <div class="review-author">
+                <div class="review-avatar">CR</div>
+                <div>
+                  <div class="review-name">Carla Rodrigues</div>
+                  <div class="review-role">Avaliou pelo WhatsApp</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-label">Dúvidas frequentes</div>
+          <h2 class="section-title">
+            Perguntas <span style="color: var(--red)">&amp; Respostas</span>
+          </h2>
+        </div>
+        <div class="faq-layout">
+          <div class="reveal-left">
+            <div class="faq-aside-box">
+              <img
+                class="faq-aside-img"
+                src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80&auto=format&fit=crop"
+                alt="Cozinha"
+                loading="lazy"
+              />
+              <div class="faq-aside-inner">
+                <div class="faq-aside-title">Ainda com dúvida?</div>
+                <p class="faq-aside-text">
+                  Fale diretamente com a gente pelo WhatsApp. Respondemos rápido
+                  e com muito carinho!
+                </p>
+                <a
+                  class="btn btn-gold"
+                  style="width: 100%; justify-content: center"
+                  href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida."
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <i
+                    data-lucide="message-circle"
+                    style="width: 16px; height: 16px"
+                  ></i>
+                  Falar no WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="faq-list reveal-right">
+            <details class="faq-item">
+              <summary class="faq-question">
+                Vocês fazem entrega em casa?
+                <span class="faq-arrow"
+                  ><i data-lucide="chevron-down"></i
+                ></span>
+              </summary>
+              <div class="faq-answer">
+                Sim! Fazemos delivery na região. Basta nos chamar pelo WhatsApp,
+                informar seu endereço e aguardar seu pedido fresquinho chegar
+                até você.
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-question">
+                Qual o tempo médio de entrega?
+                <span class="faq-arrow"
+                  ><i data-lucide="chevron-down"></i
+                ></span>
+              </summary>
+              <div class="faq-answer">
+                O tempo médio é de 30 a 50 minutos, dependendo da distância e do
+                fluxo de pedidos. Fazemos tudo com cuidado para chegar
+                quentinho!
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-question">
+                Quais as formas de pagamento aceitas?
+                <span class="faq-arrow"
+                  ><i data-lucide="chevron-down"></i
+                ></span>
+              </summary>
+              <div class="faq-answer">
+                Aceitamos dinheiro, Pix, cartão de débito e crédito. Informe sua
+                preferência na hora do pedido pelo WhatsApp.
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-question">
+                Posso personalizar meu pedido?
+                <span class="faq-arrow"
+                  ><i data-lucide="chevron-down"></i
+                ></span>
+              </summary>
+              <div class="faq-answer">
+                Com certeza! Quer tirar algum ingrediente ou pedir com molho
+                extra? É só falar no pedido. Fazemos o possível para te atender
+                do jeito que você gosta.
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-question">
+                Qual o valor mínimo para delivery?
+                <span class="faq-arrow"
+                  ><i data-lucide="chevron-down"></i
+                ></span>
+              </summary>
+              <div class="faq-answer">
+                O pedido mínimo para delivery é de R$ 20,00. Para retirada no
+                local, não há valor mínimo.
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-question">
+                Vocês trabalham aos fins de semana?
+                <span class="faq-arrow"
+                  ><i data-lucide="chevron-down"></i
+                ></span>
+              </summary>
+              <div class="faq-answer">
+                Sim! Funcionamos de segunda a sexta das 10h às 22h e aos sábados
+                e domingos das 10h às 23h. Feriados pode haver variação —
+                consulte pelo WhatsApp.
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAIXA HORÁRIOS -->
+    <div class="hours-strip">
+      <div class="hours-inner">
+        <div class="hours-item">
+          <i data-lucide="clock"></i> Seg – Sex: 10h às 22h
+        </div>
+        <div class="hours-item">
+          <i data-lucide="clock"></i> Sáb – Dom: 10h às 23h
+        </div>
+        <div class="hours-item">
+          <i data-lucide="bike"></i> Delivery disponível
+        </div>
+        <div class="hours-item">
+          <i data-lucide="credit-card"></i> Pix · Cartão · Dinheiro
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <section class="cta-section" id="delivery">
+      <div class="container cta-inner">
+        <h2 class="cta-title reveal">
+          Bateu a fome?<br /><span class="gold">A gente resolve.</span>
+        </h2>
+        <p class="cta-sub reveal">
+          Peça pelo WhatsApp agora mesmo e receba seu pedido fresquinho em casa.
+          É rápido, fácil e gostoso!
+        </p>
+        <div class="cta-actions reveal">
+          <a
+            class="btn btn-gold"
+            style="font-size: 1.1rem; padding: 16px 36px"
+            href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20no%20Cantinho%20do%20Sabor!"
+            target="_blank"
+            rel="noopener"
+          >
+            <i
+              data-lucide="message-circle"
+              style="width: 20px; height: 20px"
+            ></i>
+            Chamar no WhatsApp
+          </a>
+          <a class="btn btn-outline" href="#cardapio">
+            <i data-lucide="book-open" style="width: 18px; height: 18px"></i>
+            Ver Cardápio Completo
+          </a>
+        </div>
+        <p class="cta-info">
+          Seg – Sex: 10h às 22h &nbsp;|&nbsp; Sáb – Dom: 10h às 23h
+        </p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand-logo">Cantinho<br />do Sabor</div>
+            <p class="footer-brand-desc">
+              Desde que abrimos as portas, nossa missão é simples: comida boa,
+              feita com carinho, a um preço justo.
+            </p>
+            <div class="footer-socials">
+              <a class="footer-social-btn" href="#" aria-label="Instagram"
+                ><i data-lucide="instagram"></i
+              ></a>
+              <a class="footer-social-btn" href="#" aria-label="Facebook"
+                ><i data-lucide="facebook"></i
+              ></a>
+              <a
+                class="footer-social-btn"
+                href="https://wa.me/5500000000000"
+                target="_blank"
+                rel="noopener"
+                aria-label="WhatsApp"
+                ><i data-lucide="message-circle"></i
+              ></a>
+            </div>
+          </div>
+          <div>
+            <div class="footer-col-title">Menu</div>
+            <ul class="footer-col-list">
+              <li>
+                <a href="#cardapio"
+                  ><i data-lucide="utensils"></i> Cardápio completo</a
+                >
+              </li>
+              <li>
+                <a href="#combos"
+                  ><i data-lucide="tag"></i> Combos e promoções</a
+                >
+              </li>
+              <li>
+                <a href="#diferenciais"><i data-lucide="info"></i> Sobre nós</a>
+              </li>
+              <li>
+                <a href="#depoimentos"
+                  ><i data-lucide="star"></i> Depoimentos</a
+                >
+              </li>
+              <li>
+                <a href="#faq"
+                  ><i data-lucide="help-circle"></i> Dúvidas frequentes</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-col-title">Categorias</div>
+            <ul class="footer-col-list">
+              <li>
+                <a href="#cardapio"><i data-lucide="sandwich"></i> Lanches</a>
+              </li>
+              <li>
+                <a href="#cardapio"><i data-lucide="package"></i> Pastéis</a>
+              </li>
+              <li>
+                <a href="#cardapio"><i data-lucide="cookie"></i> Salgados</a>
+              </li>
+              <li>
+                <a href="#cardapio"><i data-lucide="soup"></i> Caldos</a>
+              </li>
+              <li>
+                <a href="#cardapio"><i data-lucide="cake"></i> Bolos</a>
+              </li>
+              <li>
+                <a href="#cardapio"><i data-lucide="candy"></i> Doces</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-col-title">Contato</div>
+            <div class="footer-contact-item">
+              <div class="fci-icon"><i data-lucide="smartphone"></i></div>
+              <div class="fci-text">
+                <strong>WhatsApp</strong>(00) 0000-0000
+              </div>
+            </div>
+            <div class="footer-contact-item">
+              <div class="fci-icon"><i data-lucide="map-pin"></i></div>
+              <div class="fci-text">
+                <strong>Endereço</strong>Rua Exemplo, 123 — Bairro, Cidade
+              </div>
+            </div>
+            <div class="footer-contact-item">
+              <div class="fci-icon"><i data-lucide="clock"></i></div>
+              <div class="fci-text">
+                <strong>Horário</strong>Seg–Sex: 10h–22h<br />Sáb–Dom: 10h–23h
+              </div>
+            </div>
+          </div>
+        </div>
+        <hr class="footer-divider" />
+        <div class="footer-bottom">
+          <span>© 2025 Cantinho do Sabor. Todos os direitos reservados.</span>
+          <span>Feito com carinho</span>
+          <a href="#">Política de privacidade</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
